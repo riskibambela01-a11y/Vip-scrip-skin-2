@@ -1,2 +1,2 @@
 #Vip-scrip-skin-2
-Online - Server
+Online Lua Server
